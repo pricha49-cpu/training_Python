@@ -1,0 +1,39 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+}
+ 
+.container {
+    width: 400px;
+    margin: 100px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 5px;
+}
+ 
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+}
+ 
+button {
+    width: 100%;
+    padding: 10px;
+    background: #007bff;
+    color: white;
+    border: none;
+}
+ 
+.alert {
+    background: #ffdddd;
+    padding: 8px;
+    margin-bottom: 10px;
+    border-left: 4px solid red;
+}
+ 
+.logout-btn {
+    display: inline-block;
+    margin-top: 15px;
+    color: red;
+}
